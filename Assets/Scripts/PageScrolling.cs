@@ -43,7 +43,7 @@ public class PageScrolling : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (shouldScroll && PageContent != null)
+        if (shouldScroll && PageContent != null && Input.mouseScrollDelta.y != 0)
         {
             scroll -= Input.mouseScrollDelta.y * scrollSpeed;
 

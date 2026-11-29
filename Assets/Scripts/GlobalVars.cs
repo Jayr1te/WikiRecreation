@@ -15,6 +15,7 @@ public static class GlobalVars
     public static List<Color> colors = new List<Color>();
 
     public static bool signedIn = false;
+    public static bool updateSignedIn = false;
     public static String accountUsername = "";
     public static Color accountColor = Color.red;
 }
